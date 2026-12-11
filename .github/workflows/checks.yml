@@ -15,7 +15,7 @@ on:
 
 
 env:
-  GO_VERSION: "1.25"
+  GO_VERSION: "1.27"
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -95,9 +95,9 @@ jobs:
           fetch-depth: 0
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v8
+        uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.7.2
+          version: v2.16.0
 
   fmt:
     name: fmt

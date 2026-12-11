@@ -1,8 +1,8 @@
 module github.com/sosedoff/pgweb
 
-go 1.25
+go 1.27
 
-toolchain go1.25.4
+toolchain go1.27.5
 
 require (
 	github.com/BurntSushi/toml v1.1.0
